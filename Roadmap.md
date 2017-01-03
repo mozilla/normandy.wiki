@@ -9,5 +9,6 @@ This section details the major issues or features we want to work on each quarte
 ### Q1 (January, February, March)
 - System add-on bugfixes and polish
   - Catch up with what self-repair can do that the system add-on can't
+  - Monitoring of recipe executions (are they failing?)
 - [Peer approval](https://github.com/mozilla/normandy/issues/287)
 - [Opt-out studies](https://github.com/mozilla/normandy/issues/323)
