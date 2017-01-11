@@ -1,5 +1,5 @@
 # Sprints
-- Current: [Sprint 2 - December 19th, 2016 - January 7th, 2016](https://github.com/mozilla/normandy/milestone/2)
+- Current: [Sprint 3 - January 10th, 2017 - January 21st, 201](https://github.com/mozilla/normandy/milestone/3)
 - [Past Sprints](https://github.com/mozilla/normandy/milestones?state=closed)
 
 # High-level Roadmap
